@@ -24,7 +24,7 @@ import S3 from "./S3.jpg"
 import S4 from "./S4.jpg"
 import S5 from "./S5.jpg"
 import S6 from "./S6.jpg"
-import S8 from "./S8.jpg"
+import s8 from "./s8.jpg"
 import S9 from "./S9.jpg"
 import S10 from "./S10.jpg"
 
@@ -54,7 +54,7 @@ export const assets = {
   S4,
   S5,
   S6,
-  S8,
+  s8,
   S9,
   S10,
   menu_icon
@@ -134,7 +134,7 @@ export const products = [
     
   },{
     _id: "t004",
-    image: S8,
+    image: s8,
     name: "Nike Air Max 270 React",
     rating: "1",
     price: "$299,43",
