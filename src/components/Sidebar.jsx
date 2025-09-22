@@ -29,7 +29,12 @@ const Sidebar = () => {
           <p className="font-bold mt-5 mb-5">Hot Deals</p>
           <ul className="space-y-7 mb-3 ml-2">
             {HotDeals.map((item, index) => (
-              <p key={index}>{item}</p>
+              <p
+                key={index}
+                className={index === 2 ? "text-blue-500 font-semibold" : ""}
+              >
+                {item}
+              </p>
             ))}
           </ul>
         </div>
@@ -37,7 +42,12 @@ const Sidebar = () => {
         <div className="px-3">
           <ul className="space-y-7 text-right mr-3 mt-15">
             {HotDealsItem.map((item, index) => (
-              <p key={index}>{item}</p>
+              <p
+                key={index}
+                className={index === 2 ? "text-blue-500 font-semibold" : ""}
+              >
+                {item}
+              </p>
             ))}
           </ul>
         </div>
@@ -77,7 +87,12 @@ const Sidebar = () => {
           <p className="font-bold mt-8 mb-5  ml-2">BRAND</p>
           <ul className="lg:space-y-7 sm:space-y-2 mb-2 sm:mb-10 ml-2">
             {brand.map((item, index) => (
-              <p key={index}>{item}</p>
+              <p
+                key={index}
+                className={index === 1 ? "text-blue-500 font-semibold" : ""}
+              >
+                {item}
+              </p>
             ))}
           </ul>
         </div>
@@ -85,7 +100,12 @@ const Sidebar = () => {
         <div className="px-3">
           <ul className="lg:space-y-7 sm:space-y-2 text-right mr-3 mt-15">
             {brandItem.map((item, index) => (
-              <p key={index}>{item}</p>
+              <p
+                key={index}
+                className={index === 1 ? "text-blue-500 font-semibold" : ""}
+              >
+                {item}
+              </p>
             ))}
           </ul>
         </div>
